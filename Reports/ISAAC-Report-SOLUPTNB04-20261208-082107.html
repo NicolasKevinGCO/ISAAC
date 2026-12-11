@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISAAC // Relatório de Diagnóstico - SOLUPTNB04</title>
+<style>
+  :root { --bg: #0b1020; --card: #121a2f; --border: #233054; --text: #e2e8f0; --muted: #94a3b8; --cyan: #00e5ff; --magenta: #d946ef; }
+  * { box-sizing: border-box; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+  body { margin: 0; padding: 24px; background: var(--bg); color: var(--text); }
+  .container { max-width: 1120px; margin: 0 auto; }
+  .header { display: flex; justify-content: space-between; align-items: center; background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--cyan); border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; }
+  .brand h1 { margin: 0; font-size: 22px; color: var(--cyan); letter-spacing: 1px; }
+  .brand p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .score-box { text-align: right; }
+  .score-val { font-size: 36px; font-weight: 800; color: #10b981; line-height: 1; }
+  .score-lbl { font-size: 12px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .card h3 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--cyan); }
+  .kv { font-size: 13px; margin: 5px 0; color: var(--text); }
+  .kv span { color: var(--muted); }
+  h2.sec { font-size: 15px; color: var(--cyan); text-transform: uppercase; letter-spacing: 1px; margin: 22px 0 10px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; margin-bottom: 18px; font-size: 13px; }
+  th { background: #182340; color: var(--cyan); text-align: left; padding: 10px 12px; font-weight: 600; font-size: 12px; text-transform: uppercase; }
+  td { padding: 10px 12px; border-top: 1px solid var(--border); vertical-align: top; }
+  .badge { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+  .ok { background: rgba(16,185,129,0.15); color: #34d399; border: 1px solid rgba(16,185,129,0.35); }
+  .warn { background: rgba(245,158,11,0.15); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
+  .crit { background: rgba(239,68,68,0.15); color: #f87171; border: 1px solid rgba(239,68,68,0.35); }
+  .info { background: rgba(0,229,255,0.12); color: #38bdf8; border: 1px solid rgba(0,229,255,0.3); }
+  .footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 24px; }
+  @media print { body { background: #fff; color: #111; } .card, table, .header { background: #fff; border-color: #ccc; } th { background: #f1f5f9; color: #0f172a; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="brand">
+      <h1>ISAAC // RELATÓRIO DE DIAGNÓSTICO AUTOMATIZADO</h1>
+      <p>Host: <strong>SOLUPTNB04</strong> &bull; Usuário: <strong>NicolasCarvalho</strong> &bull; Coletado em: 08/12/2026 08:21:07 &bull; Tempo: 20.1s</p>
+    </div>
+    <div class="score-box">
+      <div class="score-val">94 / 100</div>
+      <div class="score-lbl">HEALTHY &bull; ATEN&#199;&#195;O RECOMENDADA</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Identificação</h3>
+      <div class="kv"><span>Fabricante:</span> Acer</div>
+      <div class="kv"><span>Modelo:</span> Aspire A515-45</div>
+      <div class="kv"><span>Serial:</span> NXAYDAL00P508008559Z00</div>
+      <div class="kv"><span>SO:</span> Microsoft Windows 11 Pro (Build 26200)</div>
+    </div>
+    <div class="card">
+      <h3>CPU &amp; Firmware</h3>
+      <div class="kv"><span>CPU:</span> AMD Ryzen 7 5700U with Radeon Graphics</div>
+      <div class="kv"><span>Uso Atual:</span> 4% (8C / 16T)</div>
+      <div class="kv"><span>Boot / Secure Boot:</span> Desconhecido / Desativado</div>
+      <div class="kv"><span>TPM / Uptime:</span> Presente e Pronto / 0d 0h 27m</div>
+    </div>
+    <div class="card">
+      <h3>Memória RAM</h3>
+      <div class="kv"><span>Total:</span> 15.35 GB (2 módulos)</div>
+      <div class="kv"><span>Em uso:</span> 10.27 GB (67%)</div>
+      <div class="kv"><span>Disponível:</span> 5.08 GB</div>
+      <div class="kv"><span>Eventos 7d:</span> 0</div>
+    </div>
+    <div class="card">
+      <h3>Rede &amp; Conectividade</h3>
+      <div class="kv"><span>Veredito:</span> OK</div>
+      <div class="kv"><span>Gateway:</span> 172.10.0.1 (1.75 ms)</div>
+      <div class="kv"><span>Internet / Jitter:</span> 20.5 ms / 0.86 ms</div>
+      <div class="kv"><span>DNS / HTTPS:</span> 5.22 ms / HTTP 200</div>
+    </div>
+  </div>
+
+  <h2 class="sec">Resultados e Ações Recomendadas (OK: 8 | Atenção: 1 | Crítico: 0)</h2>
+  <table>
+    <thead><tr><th style="width:100px">Status</th><th style="width:160px">Categoria</th><th>Diagnóstico</th><th>Ação Recomendada</th></tr></thead>
+    <tbody><tr><td><span class='badge warn'>ATENCAO</span></td><td><strong>Firmware / Boot</strong></td><td>Sistema inicializado em Desconhecido.</td><td>Verificar configura&#231;&#245;es de UEFI, Secure Boot e TPM na BIOS/UEFI.</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Uptime</strong></td><td>Uptime adequado (0d 0h 27m).</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>CPU</strong></td><td>Uso de CPU normal (4%).</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>RAM</strong></td><td>Mem&#243;ria adequada (5.08 GB livres / 67% em uso).</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Disco C:</strong></td><td>C: com espa&#231;o adequado (35% livre).</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Temp Files</strong></td><td>7.29 GB em arquivos tempor&#225;rios.</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Rede</strong></td><td>Conectividade local, DNS, internet e HTTPS operando normalmente.</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Drivers</strong></td><td>Nenhum dispositivo com erro encontrado.</td><td>-</td></tr>
+<tr><td><span class='badge ok'>OK</span></td><td><strong>Servi&#231;os</strong></td><td>Servi&#231;os cr&#237;ticos operacionais.</td><td>-</td></tr>
+</tbody>
+  </table>
+
+  <h2 class="sec">Unidades de Armazenamento (Temporários: 7.29 GB | Lixeira: 0.02 GB)</h2>
+  <table>
+    <thead><tr><th>Unidade</th><th>Total</th><th>Usado</th><th>Livre</th><th>Status</th></tr></thead>
+    <tbody><tr><td><strong>C:</strong> (Windows)</td><td>237.19 GB</td><td>153.22 GB</td><td>83.97 GB (35%)</td><td><span class='badge ok'>OK</span></td></tr>
+</tbody>
+  </table>
+
+  <h2 class="sec">Módulos Físicos de Memória RAM</h2>
+  <table>
+    <thead><tr><th>#</th><th>Slot</th><th>Capacidade</th><th>Fabricante</th><th>Part Number</th><th>Velocidade</th></tr></thead>
+    <tbody><tr><td>#1</td><td>DIMM 0</td><td>8 GB</td><td>Unknown</td><td>CT8G4SFS8320.M8FE</td><td>3200 MHz</td></tr>
+<tr><td>#2</td><td>DIMM 0</td><td>8 GB</td><td>Hynix</td><td>HMAA1GS6CJR6N-XN</td><td>3200 MHz</td></tr>
+</tbody>
+  </table>
+
+  <div class="footer">Gerado automaticamente por ISAAC v4.0.0-GUI &bull; SOLUPT IT Support Automation</div>
+</div>
+</body>
+</html>

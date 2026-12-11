@@ -1,0 +1,1665 @@
+﻿{
+    "ExecutadoEm":  "08/12/2026 08:21:07",
+    "DuracaoSegundos":  20.1,
+    "HealthScore":  94,
+    "HealthStatus":  "HEALTHY",
+    "Veredito":  "ATENÇÃO RECOMENDADA",
+    "ContagemOK":  8,
+    "ContagemWarn":  1,
+    "ContagemCrit":  0,
+    "Findings":  [
+                     {
+                         "Categoria":  "Firmware / Boot",
+                         "Status":  "ATENCAO",
+                         "Mensagem":  "Sistema inicializado em Desconhecido.",
+                         "Pontuacao":  5,
+                         "AcaoRecomendada":  "Verificar configurações de UEFI, Secure Boot e TPM na BIOS/UEFI."
+                     },
+                     {
+                         "Categoria":  "Uptime",
+                         "Status":  "OK",
+                         "Mensagem":  "Uptime adequado (0d 0h 27m).",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "CPU",
+                         "Status":  "OK",
+                         "Mensagem":  "Uso de CPU normal (4%).",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "RAM",
+                         "Status":  "OK",
+                         "Mensagem":  "Memória adequada (5.08 GB livres / 67% em uso).",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "Disco C:",
+                         "Status":  "OK",
+                         "Mensagem":  "C: com espaço adequado (35% livre).",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "Temp Files",
+                         "Status":  "OK",
+                         "Mensagem":  "7.29 GB em arquivos temporários.",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "Rede",
+                         "Status":  "OK",
+                         "Mensagem":  "Conectividade local, DNS, internet e HTTPS operando normalmente.",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "Drivers",
+                         "Status":  "OK",
+                         "Mensagem":  "Nenhum dispositivo com erro encontrado.",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     },
+                     {
+                         "Categoria":  "Serviços",
+                         "Status":  "OK",
+                         "Mensagem":  "Serviços críticos operacionais.",
+                         "Pontuacao":  10,
+                         "AcaoRecomendada":  ""
+                     }
+                 ],
+    "Sistema":  {
+                    "ColetadoEm":  "08/12/2026 08:20:50",
+                    "IsAdmin":  true,
+                    "Host":  "SOLUPTNB04",
+                    "Usuario":  "NicolasCarvalho",
+                    "Fabricante":  "Acer",
+                    "Modelo":  "Aspire A515-45",
+                    "Serial":  "NXAYDAL00P508008559Z00",
+                    "PlacaMae":  "LN Calla_LC",
+                    "PlacaMaeVer":  "V1.55",
+                    "BiosFabricante":  "INSYDE Corp.",
+                    "BiosVersao":  "V1.55",
+                    "BiosData":  "26/06/2025",
+                    "ModoFirmware":  "Desconhecido",
+                    "SecureBoot":  "Desativado",
+                    "SecureBootOn":  false,
+                    "TPM":  {
+                                "Presente":  true,
+                                "Pronto":  true,
+                                "Habilitado":  true,
+                                "Ativado":  true,
+                                "Resumo":  "Presente e Pronto"
+                            },
+                    "SO":  "Microsoft Windows 11 Pro",
+                    "VersaoSO":  "10.0.26200",
+                    "BuildSO":  "26200",
+                    "Arquitetura":  "64 bits",
+                    "DataInstalacao":  "26/01/2026 16:04",
+                    "UltimoBoot":  "08/12/2026 07:53:42",
+                    "UptimeDias":  0,
+                    "UptimeHoras":  0,
+                    "UptimeMinutos":  27,
+                    "UptimeTexto":  "0d 0h 27m",
+                    "CpuNome":  "AMD Ryzen 7 5700U with Radeon Graphics",
+                    "CpuNucleos":  8,
+                    "CpuThreads":  16,
+                    "CpuClockAtual":  1801,
+                    "CpuClockMax":  1801,
+                    "CpuUsoPct":  4,
+                    "Bateria":  {
+                                    "Detectada":  true,
+                                    "Carga":  100,
+                                    "Estado":  "AC / Carregando",
+                                    "Status":  "OK"
+                                }
+                },
+    "RAM":  {
+                "TotalGB":  15.35,
+                "UsadaGB":  10.27,
+                "LivreGB":  5.08,
+                "UsoPct":  67,
+                "Status":  "OK",
+                "QtdModulos":  2,
+                "Modulos":  [
+                                {
+                                    "Indice":  1,
+                                    "CapacidadeGB":  8,
+                                    "Fabricante":  "Unknown",
+                                    "PartNumber":  "CT8G4SFS8320.M8FE",
+                                    "Velocidade":  "3200 MHz",
+                                    "Slot":  "DIMM 0"
+                                },
+                                {
+                                    "Indice":  2,
+                                    "CapacidadeGB":  8,
+                                    "Fabricante":  "Hynix",
+                                    "PartNumber":  "HMAA1GS6CJR6N-XN",
+                                    "Velocidade":  "3200 MHz",
+                                    "Slot":  "DIMM 0"
+                                }
+                            ],
+                "TopProcessos":  [
+                                     {
+                                         "PID":  12544,
+                                         "Nome":  "chrome",
+                                         "MemoriaMB":  909
+                                     },
+                                     {
+                                         "PID":  3552,
+                                         "Nome":  "Memory Compression",
+                                         "MemoriaMB":  635
+                                     },
+                                     {
+                                         "PID":  17104,
+                                         "Nome":  "chrome",
+                                         "MemoriaMB":  379
+                                     },
+                                     {
+                                         "PID":  6992,
+                                         "Nome":  "firefox",
+                                         "MemoriaMB":  364
+                                     },
+                                     {
+                                         "PID":  10044,
+                                         "Nome":  "firefox",
+                                         "MemoriaMB":  343
+                                     },
+                                     {
+                                         "PID":  16028,
+                                         "Nome":  "chrome",
+                                         "MemoriaMB":  330
+                                     },
+                                     {
+                                         "PID":  5288,
+                                         "Nome":  "powershell",
+                                         "MemoriaMB":  326
+                                     },
+                                     {
+                                         "PID":  5352,
+                                         "Nome":  "explorer",
+                                         "MemoriaMB":  318
+                                     },
+                                     {
+                                         "PID":  4804,
+                                         "Nome":  "msedge",
+                                         "MemoriaMB":  310
+                                     },
+                                     {
+                                         "PID":  5104,
+                                         "Nome":  "MsMpEng",
+                                         "MemoriaMB":  307
+                                     }
+                                 ],
+                "Eventos":  [
+
+                            ]
+            },
+    "Disco":  {
+                  "Unidades":  [
+                                   {
+                                       "Unidade":  "C:",
+                                       "Rotulo":  "Windows",
+                                       "SistemaArq":  "NTFS",
+                                       "TotalGB":  237.19,
+                                       "UsadoGB":  153.22,
+                                       "LivreGB":  83.97,
+                                       "LivrePct":  35,
+                                       "Status":  "OK"
+                                   }
+                               ],
+                  "DiscosFisicos":  [
+                                        {
+                                            "Nome":  "Kingston DataTraveler 3.0",
+                                            "Tipo":  "Unspecified",
+                                            "Bus":  "USB",
+                                            "TamanhoGB":  57.73,
+                                            "Saude":  "Healthy",
+                                            "Operacional":  "OK"
+                                        },
+                                        {
+                                            "Nome":  "IM2P33F8ABR2-256GB",
+                                            "Tipo":  "SSD",
+                                            "Bus":  "NVMe",
+                                            "TamanhoGB":  238.47,
+                                            "Saude":  "Healthy",
+                                            "Operacional":  "OK"
+                                        }
+                                    ],
+                  "TempGB":  7.29,
+                  "LixeiraGB":  0.02
+              },
+    "Rede":  {
+                 "Rede":  {
+                              "Sucesso":  true,
+                              "Adaptadores":  [
+                                                  {
+                                                      "Interface":  "Wi-Fi",
+                                                      "Descricao":  "MediaTek Wi-Fi 6 MT7921 Wireless LAN Card",
+                                                      "IPv4":  "172.10.0.5",
+                                                      "Gateway":  "172.10.0.1",
+                                                      "DNS":  "8.8.8.8, 9.9.9.9, 1.1.1.1, 172.10.0.1",
+                                                      "Status":  "Conectado"
+                                                  }
+                                              ],
+                              "Principal":  {
+                                                "Interface":  "Wi-Fi",
+                                                "Descricao":  "MediaTek Wi-Fi 6 MT7921 Wireless LAN Card",
+                                                "IPv4":  "172.10.0.5",
+                                                "Gateway":  "172.10.0.1",
+                                                "DNS":  "8.8.8.8, 9.9.9.9, 1.1.1.1, 172.10.0.1",
+                                                "Status":  "Conectado"
+                                            }
+                          },
+                 "Gateway":  {
+                                 "Status":  "OK",
+                                 "PerdaPct":  0,
+                                 "MediaMs":  1.75,
+                                 "Gateway":  "172.10.0.1"
+                             },
+                 "Internet":  {
+                                  "Status":  "OK",
+                                  "PerdaPct":  0,
+                                  "MediaMs":  20.5
+                              },
+                 "DNS":  {
+                             "Status":  "OK",
+                             "MediaMs":  5.22,
+                             "Detalhes":  [
+                                              "google.com : OK (5.46 ms)",
+                                              "cloudflare.com : OK (4.99 ms)"
+                                          ]
+                         },
+                 "Jitter":  {
+                                "Status":  "OK",
+                                "JitterMs":  0.86,
+                                "MediaMs":  20.5
+                            },
+                 "HTTPS":  {
+                               "Status":  "OK",
+                               "Codigo":  200,
+                               "TempoMs":  89.09
+                           },
+                 "Rota":  [
+
+                          ],
+                 "StatusFinal":  "OK",
+                 "Diagnostico":  "Conectividade local, DNS, internet e HTTPS operando normalmente."
+             },
+    "Drivers":  {
+                    "ComErro":  [
+
+                                ],
+                    "TotalErros":  0,
+                    "Drivers":  [
+                                    {
+                                        "DeviceName":  "Acer AcerSense UI Software Component",
+                                        "Manufacturer":  "ULIC Tek Inc.",
+                                        "DriverVersion":  "1.0.17.0",
+                                        "DriverDate":  "08/04/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Airplane Mode Controller",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.0.0.12",
+                                        "DriverDate":  "05/02/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Application Base Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.0.0.6",
+                                        "DriverDate":  "21/10/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Care Center Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.3.24.1023",
+                                        "DriverDate":  "10/11/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Device Info Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.4.12.1013",
+                                        "DriverDate":  "15/11/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Experience Zone Software Component",
+                                        "Manufacturer":  "ULIC Tek Inc.",
+                                        "DriverVersion":  "0.464.0.0",
+                                        "DriverDate":  "01/06/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Inc. System Firmware 1.05",
+                                        "Manufacturer":  "Acer Inc.",
+                                        "DriverVersion":  "5.42.1.5",
+                                        "DriverDate":  "18/05/2021"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Quick Access Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.3.29.1027",
+                                        "DriverDate":  "10/11/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer Service Software Component",
+                                        "Manufacturer":  "ULIC Tek Inc.",
+                                        "DriverVersion":  "1.0.274.0",
+                                        "DriverDate":  "27/10/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Acer SystemMonitoring Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.0.19.0",
+                                        "DriverDate":  "01/10/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Fixed Feature Button",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Lid",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Power Button",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Processor Container Device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Sleep Button",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI Thermal Zone",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ACPI x64-based PC",
+                                        "Manufacturer":  "(Standard computers)",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ADES v2.0 Software Component",
+                                        "Manufacturer":  "Acer Incorporated",
+                                        "DriverVersion":  "1.0.0.3020",
+                                        "DriverDate":  "09/01/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Audio CoProcessor",
+                                        "Manufacturer":  "AMD",
+                                        "DriverVersion":  "2.89.0.66",
+                                        "DriverDate":  "18/10/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD GPIO Controller",
+                                        "Manufacturer":  "Advanced Micro Devices, Inc",
+                                        "DriverVersion":  "2.2.0.130",
+                                        "DriverDate":  "02/11/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD High Definition Audio Device",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.1.16",
+                                        "DriverDate":  "03/01/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD I2C Controller",
+                                        "Manufacturer":  "Advanced Micro Devices, Inc.",
+                                        "DriverVersion":  "1.2.0.111",
+                                        "DriverDate":  "28/09/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD I2C Controller",
+                                        "Manufacturer":  "Advanced Micro Devices, Inc.",
+                                        "DriverVersion":  "1.2.0.111",
+                                        "DriverDate":  "28/09/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Processor",
+                                        "Manufacturer":  "Advanced Micro Devices",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/04/2009"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD PSP 10.0 Device",
+                                        "Manufacturer":  "Advanced Micro Devices Inc.",
+                                        "DriverVersion":  "4.13.0.0",
+                                        "DriverDate":  "02/06/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD Radeon(TM) Graphics",
+                                        "Manufacturer":  "Advanced Micro Devices, Inc.",
+                                        "DriverVersion":  "27.20.14016.13",
+                                        "DriverDate":  "26/10/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "AMD SMBus",
+                                        "Manufacturer":  "Advanced Micro Devices, Inc",
+                                        "DriverVersion":  "5.12.0.38",
+                                        "DriverDate":  "02/08/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "Audio Endpoint",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "30/03/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Audio Endpoint",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "30/03/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Audio Endpoint",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "30/03/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Charge Arbitration Driver",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Composite Bus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Computer Device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "DataTraveler 3.0",
+                                        "Manufacturer":  "Kingston",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Direct memory access controller",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Disk drive",
+                                        "Manufacturer":  "(Standard disk drives)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Disk drive",
+                                        "Manufacturer":  "(Standard disk drives)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Dispositivo WSD Scan",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.8115",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "ELAN I2C Filter Driver",
+                                        "Manufacturer":  "ELAN",
+                                        "DriverVersion":  "13.6.18.1",
+                                        "DriverDate":  "21/04/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "EPSON L3250 Series",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "3.80.0.0",
+                                        "DriverDate":  "27/06/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "EPSON L3250 Series-45ECC1",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic PnP Monitor",
+                                        "Manufacturer":  "(Standard monitor types)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic PnP Monitor",
+                                        "Manufacturer":  "(Standard monitor types)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software component",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic software device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic volume shadow copy",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic volume shadow copy",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Generic volume shadow copy",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID Keyboard Device",
+                                        "Manufacturer":  "(Standard keyboards)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant consumer control device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant mouse",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant system controller",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant touch pad",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant vendor-defined device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant vendor-defined device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant vendor-defined device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "HID-compliant wireless radio controls",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "High Definition Audio Bus",
+                                        "Manufacturer":  "AMD",
+                                        "DriverVersion":  "20.10.0.1",
+                                        "DriverDate":  "13/02/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "High Definition Audio Controller",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "26/04/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "High precision event timer",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "I2C HID Device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Local Print Queue",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "MediaTek Bluetooth MT7921",
+                                        "Manufacturer":  "Mediatek Inc.",
+                                        "DriverVersion":  "1.3.15.143",
+                                        "DriverDate":  "16/03/2022"
+                                    },
+                                    {
+                                        "DeviceName":  "MediaTek Wi-Fi 6 MT7921 Wireless LAN Card",
+                                        "Manufacturer":  "MediaTek, Inc.",
+                                        "DriverVersion":  "3.0.1.1309",
+                                        "DriverDate":  "16/03/2022"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft AC Adapter",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft ACPI-Compliant Control Method Battery",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft ACPI-Compliant Embedded Controller",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft ACPI-Compliant System",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Basic Display Driver",
+                                        "Manufacturer":  "(Standard display types)",
+                                        "DriverVersion":  "10.0.26100.4202",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Basic Render Driver",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Hyper-V Virtualization Infrastructure Driver",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Hypervisor Service",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Input Configuration Device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Kernel Debug Network Adapter",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8457",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Storage Spaces Controller",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8457",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Streaming Service Proxy",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft System Management BIOS Driver",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft UEFI-Compliant System",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Virtual Drive Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1591",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Wi-Fi Direct Virtual Adapter",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Wi-Fi Direct Virtual Adapter",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Windows Management Interface for ACPI",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Microsoft Windows Management Interface for ACPI",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Motherboard resources",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Motherboard resources",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Motherboard resources",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "NDIS Virtual Network Adapter Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Numeric data processor",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Complex",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI Express Root Port",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard host CPU bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "PCI standard ISA bridge",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Plug and Play Software Device Enumerator",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.4202",
+                                        "DriverDate":  "22/05/2025"
+                                    },
+                                    {
+                                        "DeviceName":  "Programmable interrupt controller",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Realtek Audio",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "6.0.9683.1",
+                                        "DriverDate":  "13/05/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Realtek Audio Effects Component",
+                                        "Manufacturer":  "Realtek",
+                                        "DriverVersion":  "13.0.6000.1167",
+                                        "DriverDate":  "22/01/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Realtek Audio Universal Service",
+                                        "Manufacturer":  "Realtek",
+                                        "DriverVersion":  "1.0.760.0",
+                                        "DriverDate":  "13/05/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Realtek Hardware Support Application",
+                                        "Manufacturer":  "Realtek",
+                                        "DriverVersion":  "11.0.6000.330",
+                                        "DriverDate":  "13/05/2024"
+                                    },
+                                    {
+                                        "DeviceName":  "Realtek PCIe GbE Family Controller",
+                                        "Manufacturer":  "Realtek",
+                                        "DriverVersion":  "10.45.928.2020",
+                                        "DriverDate":  "27/09/2020"
+                                    },
+                                    {
+                                        "DeviceName":  "Remote Desktop Device Redirector Bus",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Remote Desktop USB Hub",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Standard NVM Express Controller",
+                                        "Manufacturer":  "Standard NVM Express Controller",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Standard PS/2 Keyboard",
+                                        "Manufacturer":  "(Standard keyboards)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Standard SATA AHCI Controller",
+                                        "Manufacturer":  "Standard SATA AHCI Controller",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Standard SATA AHCI Controller",
+                                        "Manufacturer":  "Standard SATA AHCI Controller",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "System board",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "System CMOS/real time clock",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "System speaker",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "System timer",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Trusted Platform Module 2.0",
+                                        "Manufacturer":  "(Standard)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "UMBus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "UMBus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "UMBus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "UMBus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "UMBus Root Bus Enumerator",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Composite Device",
+                                        "Manufacturer":  "(Standard USB Host Controller)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Composite Device",
+                                        "Manufacturer":  "(Standard USB Host Controller)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Composite Device",
+                                        "Manufacturer":  "(Standard USB Host Controller)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Input Device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Input Device",
+                                        "Manufacturer":  "(Standard system devices)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Mass Storage Device",
+                                        "Manufacturer":  "Compatible USB storage device",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Root Hub (USB 3.0)",
+                                        "Manufacturer":  "(Standard USB HUBs)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "26/04/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Root Hub (USB 3.0)",
+                                        "Manufacturer":  "(Standard USB HUBs)",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "26/04/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "USB Video Device",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "USB xHCI Compliant Host Controller",
+                                        "Manufacturer":  "Generic USB xHCI Host Controller",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "26/04/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "USB xHCI Compliant Host Controller",
+                                        "Manufacturer":  "Generic USB xHCI Host Controller",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "26/04/2026"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.5074",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "Volume Manager",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.8328",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (IKEv2)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (IP)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (IPv6)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (L2TP)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (Network Monitor)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (PPPOE)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (PPTP)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WAN Miniport (SSTP)",
+                                        "Manufacturer":  "Microsoft",
+                                        "DriverVersion":  "10.0.26100.1",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WinUsb Device",
+                                        "Manufacturer":  "WinUsb Device",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    },
+                                    {
+                                        "DeviceName":  "WSD Print Device",
+                                        "Manufacturer":  "EPSON",
+                                        "DriverVersion":  "10.0.26100.1150",
+                                        "DriverDate":  "20/06/2006"
+                                    }
+                                ],
+                    "TotalDrivers":  189,
+                    "Status":  "OK"
+                },
+    "Servicos":  {
+                     "Importantes":  [
+                                         {
+                                             "Nome":  "wuauserv",
+                                             "DisplayName":  "Windows Update",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Manual",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "bits",
+                                             "DisplayName":  "Serviço de Transferência Inteligente em Segundo Plano",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Manual",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "Dnscache",
+                                             "DisplayName":  "Cliente DNS",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         },
+                                         {
+                                             "Nome":  "Dhcp",
+                                             "DisplayName":  "Cliente DHCP",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         },
+                                         {
+                                             "Nome":  "Spooler",
+                                             "DisplayName":  "Spooler de Impressão",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         },
+                                         {
+                                             "Nome":  "WinDefend",
+                                             "DisplayName":  "Serviço Microsoft Defender Antivírus",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         },
+                                         {
+                                             "Nome":  "LanmanWorkstation",
+                                             "DisplayName":  "Estação de trabalho",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         },
+                                         {
+                                             "Nome":  "LanmanServer",
+                                             "DisplayName":  "Servidor",
+                                             "Status":  "Running",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "OK"
+                                         }
+                                     ],
+                     "AutoParados":  [
+                                         {
+                                             "Nome":  "gpsvc",
+                                             "DisplayName":  "Cliente da Política de Grupo",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "MapsBroker",
+                                             "DisplayName":  "Gerenciador de Mapas Baixados",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "GoogleUpdaterInternalService159.0.8140.0",
+                                             "DisplayName":  "Google Updater Internal Service (GoogleUpdaterInternalService159.0.8140.0)",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "GoogleUpdaterService159.0.8140.0",
+                                             "DisplayName":  "Google Updater Service (GoogleUpdaterService159.0.8140.0)",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "edgeupdate",
+                                             "DisplayName":  "Microsoft Edge Update Service (edgeupdate)",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "sppsvc",
+                                             "DisplayName":  "Proteção de Software",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "AppXSvc",
+                                             "DisplayName":  "Serviço de Implantação AppX (AppXSVC)",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         },
+                                         {
+                                             "Nome":  "brave",
+                                             "DisplayName":  "Serviço do Brave Update (brave)",
+                                             "Status":  "Stopped",
+                                             "StartType":  "Automatic",
+                                             "Saude":  "ATENCAO"
+                                         }
+                                     ],
+                     "Todos":  [
+
+                               ],
+                     "CriticosImp":  0,
+                     "Status":  "ATENCAO"
+                 },
+    "Startup":  {
+                    "Itens":  [
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "OneDrive",
+                                      "Comando":  "\"C:\\Users\\NicolasCarvalho\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\" /background"
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "Microsoft.Lists",
+                                      "Comando":  "C:\\Users\\NicolasCarvalho\\AppData\\Local\\Microsoft\\OneDrive\\26.212.1029.0006\\OneDrive.Sync.Service.exe"
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "Adobe Acrobat Synchronizer",
+                                      "Comando":  "\"C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "Teams",
+                                      "Comando":  "\"C:\\Users\\NicolasCarvalho\\AppData\\Local\\Microsoft\\WindowsApps\\MSTeams_8wekyb3d8bbwe\\ms-teams.exe\" msteams:system-initiated"
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000001",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIYWE.EXE /EPT \"EPLTarget\\P0000000000000001\" /M \"L3250 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000000",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIYWE.EXE /EPT \"EPLTarget\\P0000000000000000\" /M \"L3250 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000002",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIYWE.EXE /EPT \"EPLTarget\\P0000000000000002\" /M \"L3250 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000003",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIRWE.EXE /EPT \"EPLTarget\\P0000000000000003\" /M \"L395 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000004",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIRWE.EXE /EPT \"EPLTarget\\P0000000000000004\" /M \"L395 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000005",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIN8E.EXE /EPT \"EPLTarget\\P0000000000000005\" /M \"L375 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "EPLTarget\\P0000000000000006",
+                                      "Comando":  "C:\\WINDOWS\\system32\\spool\\DRIVERS\\x64\\3\\E_YATIN8E.EXE /EPT \"EPLTarget\\P0000000000000006\" /M \"L375 Series\""
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "GoogleChromeAutoLaunch_C8553D9F29146B961B91F4FF9BA57E83",
+                                      "Comando":  "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --startup-foreground-launch"
+                                  },
+                                  {
+                                      "Origem":  "USUÁRIO ATUAL",
+                                      "Programa":  "UniFi Endpoint",
+                                      "Comando":  "C:\\Program Files\\UniFi Identity Standard\\UniFi Endpoint.exe /autorun"
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 64-BIT",
+                                      "Programa":  "SecurityHealth",
+                                      "Comando":  "C:\\WINDOWS\\system32\\SecurityHealthSystray.exe"
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 64-BIT",
+                                      "Programa":  "RtkAudUService",
+                                      "Comando":  "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_a5b5950537cd134e\\RtkAudUService64.exe\" -background"
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 64-BIT",
+                                      "Programa":  "CloudflareWARP",
+                                      "Comando":  "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\Cloudflare WARP.exe"
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 32-BIT",
+                                      "Programa":  "EEventManager",
+                                      "Comando":  "\"C:\\Program Files (x86)\\Epson Software\\Event Manager\\EEventManager.exe\""
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 32-BIT",
+                                      "Programa":  "Lightshot",
+                                      "Comando":  "C:\\Program Files (x86)\\Skillbrains\\lightshot\\Lightshot.exe"
+                                  },
+                                  {
+                                      "Origem":  "SISTEMA 32-BIT",
+                                      "Programa":  "SunJavaUpdateSched",
+                                      "Comando":  "\"C:\\Program Files (x86)\\Common Files\\Java\\Java Update\\jusched.exe\""
+                                  },
+                                  {
+                                      "Origem":  "PASTA STARTUP",
+                                      "Programa":  "SolusCRM.lnk",
+                                      "Comando":  "C:\\Users\\NicolasCarvalho\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\SolusCRM.lnk"
+                                  }
+                              ],
+                    "Total":  20
+                }
+}

@@ -1,0 +1,17 @@
+﻿============================================================
+ISAAC // SYSTEM IDENTIFICATION & INVENTORY
+============================================================
+Nome do computador : SOLUPTNB04
+Usuário logado     : NicolasCarvalho
+Fabricante         : Acer
+Modelo             : Aspire A515-45
+Número de série    : NXAYDAL00P508008559Z00
+Placa-mãe          : LN Calla_LC
+BIOS               : INSYDE Corp. V1.55 (26/06/2025)
+Firmware / Boot    : Desconhecido | Secure Boot: Desativado | TPM: Presente e Pronto
+Sistema Operacional: Microsoft Windows 11 Pro (64 bits - Build 26200)
+Data Instalação    : 26/01/2026 16:04
+Último Boot        : 08/12/2026 07:53:42 (0d 0h 27m)
+Processador        : AMD Ryzen 7 5700U with Radeon Graphics (8C/16T)
+Data da Coleta     : 08/12/2026 08:20:50
+============================================================
